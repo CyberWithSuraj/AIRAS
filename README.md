@@ -120,8 +120,6 @@ This project was submitted to the:
 
 **UIDAI Data Hackathon – 2026**
 
-Team ID: **UIDAI_4122**
-
 The project was developed as a solo submission.
 
 Although the project was not selected among the final winners, the hackathon provided valuable experience in working with real-world government datasets and understanding how advanced data-analysis projects can be developed.
